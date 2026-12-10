@@ -57,7 +57,7 @@
     · <a href="https://github.com/kimmandoo/DRTAA"><b>자율주행차량 기반 스마트 투어 서비스 - DRTAA(다타)</b></a>
       · 삼성 청년 SW 아카데미 11기 특화프로젝트 우수 프로젝트<br>
     · <a href="https://github.com/kimmandoo/spull"><b>Spull - Youtube Downloader</b></a>
-      · YtDlp를 활용한 Tauri + Rust 프로젝트
+      · YtDlp를 활용한 flutter desktop + dart 프로젝트
   </sub>
 </p>
 
